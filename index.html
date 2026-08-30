@@ -6,13 +6,14 @@
   <title>Clyvex Tech | Software & Digital Solutions</title>
   <style>
     :root {
-      --bg: #090d16;
-      --card-bg: #111827;
+      --bg: #070b13;
+      --card-bg: #0f172a;
       --accent: #00d2ff;
+      --accent-grad: linear-gradient(135deg, #00d2ff 0%, #3a7bd5 100%);
       --accent-glow: rgba(0, 210, 255, 0.25);
-      --text-main: #f9fafb;
-      --text-muted: #9ca3af;
-      --border: #1f293d;
+      --text-main: #f8fafc;
+      --text-muted: #94a3b8;
+      --border: #1e293b;
     }
     * {
       box-sizing: border-box;
@@ -27,13 +28,13 @@
       overflow-x: hidden;
     }
 
-    /* 1. Navbar & Logo */
+    /* 1. Header & Navigation */
     nav {
       display: flex;
       justify-content: space-between;
       align-items: center;
       padding: 18px 8%;
-      background: rgba(9, 13, 22, 0.9);
+      background: rgba(7, 11, 19, 0.85);
       border-bottom: 1px solid var(--border);
       position: sticky;
       top: 0;
@@ -49,7 +50,7 @@
     .logo-icon {
       width: 34px;
       height: 34px;
-      background: linear-gradient(135deg, #00d2ff 0%, #3a7bd5 100%);
+      background: var(--accent-grad);
       border-radius: 8px;
       display: flex;
       align-items: center;
@@ -80,11 +81,11 @@
 
     /* Section Global */
     .section {
-      padding: 60px 8%;
+      padding: 70px 8%;
     }
     .section-title {
       text-align: center;
-      margin-bottom: 40px;
+      margin-bottom: 45px;
     }
     .section-title h2 {
       font-size: 2.2rem;
@@ -95,10 +96,10 @@
       font-size: 0.95rem;
     }
 
-    /* Home: Intro */
+    /* Hero / Home intro */
     .hero {
       text-align: center;
-      padding: 90px 20px 50px;
+      padding: 90px 20px 60px;
       max-width: 900px;
       margin: 0 auto;
     }
@@ -112,9 +113,11 @@
       font-size: 0.85rem;
       font-weight: 600;
       margin-bottom: 20px;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
     }
     .hero h1 {
-      font-size: 2.8rem;
+      font-size: 3rem;
       line-height: 1.2;
       margin-bottom: 18px;
       background: linear-gradient(135deg, #ffffff 40%, #00d2ff 100%);
@@ -127,70 +130,189 @@
       max-width: 680px;
       margin: 0 auto 30px;
     }
-    .btn-primary {
-      background: linear-gradient(135deg, #00d2ff, #0072ff);
+    .btn-pill {
+      background: var(--accent-grad);
       color: white;
-      padding: 12px 30px;
-      border-radius: 8px;
+      padding: 12px 32px;
+      border-radius: 30px;
       text-decoration: none;
       font-weight: 600;
       box-shadow: 0 4px 15px var(--accent-glow);
       display: inline-block;
+      transition: transform 0.2s;
+    }
+    .btn-pill:hover {
+      transform: translateY(-2px);
     }
 
-    /* About: Background */
-    .about-card {
-      background: var(--card-bg);
-      padding: 35px;
-      border-radius: 12px;
-      border: 1px solid var(--border);
-      max-width: 850px;
+    /* Split 2-Column Section (Reference Style) */
+    .split-layout {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 50px;
+      align-items: center;
+      max-width: 1150px;
       margin: 0 auto;
     }
+    .split-content .sub-tag {
+      color: var(--accent);
+      font-size: 0.85rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      margin-bottom: 10px;
+      display: block;
+    }
+    .split-content h2 {
+      font-size: 2.3rem;
+      line-height: 1.25;
+      margin-bottom: 18px;
+      color: #fff;
+    }
+    .split-content .main-desc {
+      color: var(--text-muted);
+      font-size: 1rem;
+      margin-bottom: 28px;
+    }
+    .feature-duo {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+      margin-bottom: 30px;
+    }
+    .feature-item {
+      display: flex;
+      gap: 12px;
+    }
+    .feature-icon {
+      font-size: 1.4rem;
+      color: var(--accent);
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+    .feature-item h4 {
+      font-size: 1rem;
+      color: #fff;
+      margin-bottom: 6px;
+    }
+    .feature-item p {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+    }
+    .split-visual {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+    .split-visual img {
+      width: 100%;
+      max-width: 480px;
+      border-radius: 16px;
+      border: 1px solid var(--border);
+      box-shadow: 0 10px 30px rgba(0, 210, 255, 0.1);
+    }
 
-    /* Content: Services */
-    .grid {
+    /* Why Choose List */
+    .why-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+    .why-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      font-size: 0.95rem;
+      color: var(--text-muted);
+    }
+    .why-list li .spark {
+      color: var(--accent);
+      font-size: 1.1rem;
+      line-height: 1.4;
+    }
+
+    /* IT Methodology Flow Steps */
+    .method-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 20px;
+      max-width: 1150px;
+      margin: 0 auto;
+    }
+    .method-card {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 24px;
+      position: relative;
+      transition: transform 0.2s, border-color 0.2s;
+    }
+    .method-card:hover {
+      transform: translateY(-4px);
+      border-color: rgba(0, 210, 255, 0.4);
+    }
+    .method-step {
+      font-size: 1.8rem;
+      font-weight: 800;
+      color: rgba(0, 210, 255, 0.3);
+      margin-bottom: 12px;
+      font-family: monospace;
+    }
+    .method-card h3 {
+      font-size: 1.15rem;
+      color: #fff;
+      margin-bottom: 8px;
+    }
+    .method-card p {
+      color: var(--text-muted);
+      font-size: 0.9rem;
+    }
+
+    /* Services Grid */
+    .grid-services {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
       gap: 24px;
-      max-width: 1100px;
+      max-width: 1150px;
       margin: 0 auto;
     }
-    .card {
+    .service-card {
       background: var(--card-bg);
       padding: 28px;
-      border-radius: 12px;
+      border-radius: 14px;
       border: 1px solid var(--border);
       transition: transform 0.2s;
     }
-    .card:hover {
+    .service-card:hover {
       transform: translateY(-4px);
+      border-color: rgba(0, 210, 255, 0.4);
     }
-    .card h3 {
+    .service-card h3 {
       font-size: 1.2rem;
       margin-bottom: 10px;
       color: #fff;
     }
-    .card p {
+    .service-card p {
       color: var(--text-muted);
       font-size: 0.95rem;
     }
 
-    /* Team Grid - 6 Members */
-    .team-grid {
+    /* Team Section: Exact 3 UP 3 DOWN Layout */
+    .team-grid-3x2 {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
-      gap: 24px;
-      max-width: 1000px;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 26px;
+      max-width: 960px;
       margin: 0 auto;
     }
     .team-card {
       background: var(--card-bg);
       border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: 24px 16px;
+      border-radius: 16px;
+      padding: 26px 16px;
       text-align: center;
-      transition: transform 0.2s;
+      transition: transform 0.2s, border-color 0.2s;
     }
     .team-card:hover {
       transform: translateY(-4px);
@@ -207,7 +329,7 @@
       display: block;
     }
     .team-card h4 {
-      font-size: 1.05rem;
+      font-size: 1.1rem;
       color: #ffffff;
       font-weight: 600;
     }
@@ -217,8 +339,9 @@
       font-size: 0.75rem;
       color: var(--accent);
       background: rgba(0, 210, 255, 0.1);
-      padding: 2px 8px;
-      border-radius: 4px;
+      padding: 2px 10px;
+      border-radius: 20px;
+      border: 1px solid rgba(0, 210, 255, 0.25);
     }
 
     /* Contact Section */
@@ -227,7 +350,7 @@
       margin: 0 auto;
       background: var(--card-bg);
       border: 1px solid var(--border);
-      border-radius: 14px;
+      border-radius: 16px;
       padding: 35px;
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
@@ -237,9 +360,9 @@
 
     /* Footer */
     footer {
-      background: #05080e;
+      background: #04070c;
       border-top: 1px solid var(--border);
-      padding: 30px 8%;
+      padding: 35px 8%;
       text-align: center;
       color: var(--text-muted);
       font-size: 0.85rem;
@@ -250,16 +373,23 @@
       margin: 0 8px;
     }
 
-    @media (max-width: 768px) {
+    /* Responsive */
+    @media (max-width: 900px) {
+      .split-layout { grid-template-columns: 1fr; gap: 35px; }
+      .feature-duo { grid-template-columns: 1fr; }
+      .team-grid-3x2 { grid-template-columns: repeat(2, 1fr); }
+    }
+    @media (max-width: 600px) {
       .hero h1 { font-size: 2.2rem; }
+      .split-content h2 { font-size: 1.8rem; }
       .nav-links { display: none; }
-      .team-grid { grid-template-columns: repeat(2, 1fr); }
+      .team-grid-3x2 { grid-template-columns: 1fr; max-width: 280px; }
     }
   </style>
 </head>
 <body>
 
-  <!-- 1. Header & Navigation -->
+  <!-- Navigation -->
   <nav>
     <a href="#" class="logo-container">
       <div class="logo-icon">C</div>
@@ -267,98 +397,192 @@
     </a>
     <div class="nav-links">
       <a href="#about">About</a>
+      <a href="#methodology">Methodology</a>
       <a href="#services">Services</a>
       <a href="#team">Team</a>
       <a href="#contact">Contact</a>
     </div>
   </nav>
 
-  <!-- Home (Intro) -->
+  <!-- Hero / Home Intro -->
   <section class="hero">
     <div class="badge">Next-Generation IT & Software Engineering</div>
     <h1>Driving Digital Growth Through Smart Technology</h1>
     <p>Clyvex Tech specializes in full-stack web platforms, mobile software, and intelligent cloud systems built for forward-thinking enterprises.</p>
-    <a href="#contact" class="btn-primary">Connect With Us</a>
+    <a href="#contact" class="btn-pill">Connect With Us</a>
   </section>
 
-  <!-- About (Background & Mission) -->
-  <section id="about" class="section">
+  <!-- Section 1: About Clyvex Tech (Reference Style) -->
+  <section id="about" class="section" style="background: rgba(15, 23, 42, 0.4);">
+    <div class="split-layout">
+      <div class="split-content">
+        <span class="sub-tag">ABOUT CLYVEX TECH</span>
+        <h2>Creative ideas,<br>considerate solutions</h2>
+        <p class="main-desc">
+          Formed by passionate developers and tech innovators, Clyvex Tech has teamed up with diverse talents to design and develop cutting-edge online solutions. We bring the best digital experience to your business through engineering discipline and outstanding delivery.
+        </p>
+        
+        <div class="feature-duo">
+          <div class="feature-item">
+            <div class="feature-icon">💡</div>
+            <div>
+              <h4>Intellectual solutions</h4>
+              <p>We analyze your business workflow to create custom software tailored precisely for you.</p>
+            </div>
+          </div>
+          <div class="feature-item">
+            <div class="feature-icon">🤝</div>
+            <div>
+              <h4>A wise tech partner</h4>
+              <p>We contribute our extensive engineering knowledge to take your digital products to the next level.</p>
+            </div>
+          </div>
+        </div>
+
+        <a href="#methodology" class="btn-pill">Our IT Methods</a>
+      </div>
+
+      <div class="split-visual">
+        <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800&auto=format&fit=crop&q=80" alt="Tech Architecture & Dashboard Showcase" />
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 2: IT Methodology & Workflow (NEW) -->
+  <section id="methodology" class="section">
     <div class="section-title">
-      <h2>About Clyvex Tech</h2>
-      <p>Pioneering technological agility and digital transformation</p>
+      <h2>Our IT Methodology</h2>
+      <p>A rigorous, agile-driven Software Development Life Cycle (SDLC)</p>
     </div>
-    <div class="about-card">
-      <p style="margin-bottom: 12px;"><strong>Clyvex Tech</strong> is an agile technology and software solutions consultancy committed to accelerating business growth. We combine modern architectural frameworks with user-first design to deliver resilient, scalable, and high-performance digital products.</p>
-      <p><strong>Mission:</strong> To empower modern businesses through robust software engineering and smart digital integration.<br>
-      <strong>Vision:</strong> To become a leading regional tech catalyst recognized for clean code, reliability, and impactful innovation.</p>
+    <div class="method-grid">
+      <div class="method-card">
+        <div class="method-step">01</div>
+        <h3>Discovery & Architecture</h3>
+        <p>Comprehensive system requirement gathering, database schema modeling, and modular architecture planning.</p>
+      </div>
+
+      <div class="method-card">
+        <div class="method-step">02</div>
+        <h3>UI/UX Prototyping</h3>
+        <p>Interactive wireframing and user journey design to ensure intuitive navigation and modern visual appeal.</p>
+      </div>
+
+      <div class="method-card">
+        <div class="method-step">03</div>
+        <h3>Agile Sprint Dev</h3>
+        <p>Iterative code sprints following clean architecture patterns with component reusability and scalability.</p>
+      </div>
+
+      <div class="method-card">
+        <div class="method-step">04</div>
+        <h3>CI/CD & Cloud Launch</h3>
+        <p>Automated regression testing, Vercel/AWS cloud deployment, and 24/7 serverless performance monitoring.</p>
+      </div>
     </div>
   </section>
 
-  <!-- Content (Services Details) -->
+  <!-- Section 3: Why Choose Us (Reference Style with Starred Bullets) -->
+  <section id="expertise" class="section" style="background: rgba(15, 23, 42, 0.4);">
+    <div class="split-layout">
+      <div class="split-visual">
+        <img src="https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?w=800&auto=format&fit=crop&q=80" alt="Why Choose Clyvex Tech" />
+      </div>
+
+      <div class="split-content">
+        <span class="sub-tag">OUR EXPERTISE</span>
+        <h2>Why Choose Clyvex?</h2>
+        
+        <ul class="why-list" style="margin-top: 20px;">
+          <li>
+            <span class="spark">✱</span>
+            <span>We offer fully personalized, cost-efficient development processes that fit your project scope and budget.</span>
+          </li>
+          <li>
+            <span class="spark">✱</span>
+            <span>High-quality technical consulting during all stages of your software and web engineering project.</span>
+          </li>
+          <li>
+            <span class="spark">✱</span>
+            <span>Dedicated agile teams focused entirely on your specific business growth milestones.</span>
+          </li>
+          <li>
+            <span class="spark">✱</span>
+            <span>We prioritize sustainable, long-term partnerships—ensuring high reliability and client satisfaction.</span>
+          </li>
+          <li>
+            <span class="spark">✱</span>
+            <span>Engineered on modern cloud infrastructures with robust security and automated CI/CD deployment.</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 4: Products & Services Details -->
   <section id="services" class="section">
     <div class="section-title">
       <h2>Products & Services</h2>
-      <p>Tailored technology capabilities to solve real-world problems</p>
+      <p>Tailored technology capabilities to solve real-world business challenges</p>
     </div>
-    <div class="grid">
-      <div class="card">
+    <div class="grid-services">
+      <div class="service-card">
         <h3>💻 Custom Web Engineering</h3>
-        <p>End-to-end responsive web applications built with modern frameworks, ensuring blistering speed, SEO optimization, and secure databases.</p>
+        <p>Responsive, lightning-fast web platforms built with modern frontend frameworks, secure databases, and SEO optimization.</p>
       </div>
-      <div class="card">
+      <div class="service-card">
         <h3>📱 Mobile App Development</h3>
-        <p>Cross-platform iOS and Android software crafted with intuitive UI/UX workflows to maximize user retention and brand reach.</p>
+        <p>Cross-platform iOS and Android software crafted with intuitive UI/UX workflows to maximize user retention and brand value.</p>
       </div>
-      <div class="card">
+      <div class="service-card">
         <h3>☁️ Cloud & DevOps Solutions</h3>
         <p>Continuous integration, serverless hosting configurations, and scalable cloud management for seamless 24/7 uptime.</p>
       </div>
-      <div class="card">
+      <div class="service-card">
         <h3>🔒 Tech Consultation & Security</h3>
         <p>Strategic architecture review, API integrations, data security audits, and dedicated maintenance support for long-term stability.</p>
       </div>
     </div>
   </section>
 
-  <!-- Team Members (6 Members) -->
-  <section id="team" class="section">
+  <!-- Section 5: Team Members (Fixed 3 UP 3 DOWN) -->
+  <section id="team" class="section" style="background: rgba(15, 23, 42, 0.4);">
     <div class="section-title">
       <h2>Our Team Members</h2>
       <p>The core group members behind Clyvex Tech</p>
     </div>
-    <div class="team-grid">
-      <!-- Member 1: Yong Jun Jie (Leader) -->
+    <div class="team-grid-3x2">
+      <!-- Row 1: Member 1 (Leader) -->
       <div class="team-card">
         <img class="team-img" src="./a0f9079e-7eb1-4b5b-bd3a-7ab0858b345b.jpeg" alt="Yong Jun Jie" />
         <h4>Yong Jun Jie</h4>
         <span class="tag">Leader</span>
       </div>
 
-      <!-- Member 2: Hu Guan Jing -->
+      <!-- Row 1: Member 2 -->
       <div class="team-card">
         <img class="team-img" src="./b5f00694-85af-4587-8e67-4cb172bbd698.jpeg" alt="Hu Guan Jing" />
         <h4>Hu Guan Jing</h4>
       </div>
 
-      <!-- Member 3: Chee Wei Keong -->
+      <!-- Row 1: Member 3 -->
       <div class="team-card">
         <img class="team-img" src="./eb0393ee-db48-4f14-8f4a-76bf583de048.jpeg" alt="Chee Wei Keong" />
         <h4>Chee Wei Keong</h4>
       </div>
 
-      <!-- Member 4: Loh Yee Siang -->
+      <!-- Row 2: Member 4 -->
       <div class="team-card">
         <img class="team-img" src="./9a43f4f2-3418-44e0-b2c1-db66ae6edbac.jpeg" alt="Loh Yee Siang" />
         <h4>Loh Yee Siang</h4>
       </div>
 
-      <!-- Member 5: Lee Soon Foong -->
+      <!-- Row 2: Member 5 -->
       <div class="team-card">
         <img class="team-img" src="./5701b1f8-270d-4e70-9b37-b43fd1add402.jpeg" alt="Lee Soon Foong" />
         <h4>Lee Soon Foong</h4>
       </div>
 
-      <!-- Member 6: Ethan Kiau Keng Hin -->
+      <!-- Row 2: Member 6 -->
       <div class="team-card">
         <img class="team-img" src="./33b0855f-dff6-4557-a013-6eb42752857a.jpeg" alt="Ethan Kiau Keng Hin" />
         <h4>Ethan Kiau Keng Hin</h4>
@@ -366,7 +590,7 @@
     </div>
   </section>
 
-  <!-- Contact Information -->
+  <!-- Section 6: Contact Information -->
   <section id="contact" class="section">
     <div class="section-title">
       <h2>Contact Information</h2>
@@ -397,6 +621,8 @@
     <div>
       <a href="https://instagram.com" target="_blank">Instagram (@clyvex tech)</a> •
       <a href="#about">About</a> •
+      <a href="#methodology">Methodology</a> •
+      <a href="#services">Services</a> •
       <a href="#contact">Contact</a>
     </div>
   </footer>
