@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Clyvex Tech | Innovating the Digital Frontier</title>
+  <title>Clyvex Tech | Software & Digital Solutions</title>
   <style>
     :root {
       --bg: #090d16;
@@ -78,7 +78,7 @@
       color: var(--accent);
     }
 
-    /* Section Global */
+    /* Section Styling */
     .section {
       padding: 60px 8%;
     }
@@ -95,7 +95,7 @@
       font-size: 0.95rem;
     }
 
-    /* Hero / Home intro */
+    /* Home: Intro */
     .hero {
       text-align: center;
       padding: 90px 20px 50px;
@@ -138,7 +138,17 @@
       display: inline-block;
     }
 
-    /* Cards & Grids */
+    /* About: Background */
+    .about-card {
+      background: var(--card-bg);
+      padding: 35px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      max-width: 850px;
+      margin: 0 auto;
+    }
+
+    /* Content: Services Details */
     .grid {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
@@ -166,79 +176,43 @@
       font-size: 0.95rem;
     }
 
-    /* Interactive Video Frame */
-    .video-container {
-      max-width: 800px;
-      margin: 0 auto;
-      border-radius: 14px;
-      overflow: hidden;
-      border: 1px solid var(--border);
-      box-shadow: 0 8px 24px rgba(0,0,0,0.5);
-    }
-    .video-container iframe {
-      width: 100%;
-      height: 420px;
-      border: none;
-      display: block;
-    }
-
-    /* Interactive Details/Accordion */
-    details {
-      background: var(--card-bg);
-      border: 1px solid var(--border);
-      padding: 16px;
-      border-radius: 8px;
-      margin-bottom: 12px;
-      max-width: 800px;
-      margin-left: auto;
-      margin-right: auto;
-      cursor: pointer;
-    }
-    details summary {
-      font-weight: 600;
-      color: var(--accent);
-    }
-    details p {
-      margin-top: 10px;
-      color: var(--text-muted);
-      font-size: 0.95rem;
-    }
-
-    /* Team Section */
+    /* Team: Members (Photo & Name) */
     .team-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-      gap: 20px;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 24px;
       max-width: 900px;
       margin: 0 auto;
     }
     .team-card {
       background: var(--card-bg);
       border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 24px;
+      border-radius: 14px;
+      padding: 24px 16px;
       text-align: center;
+      transition: transform 0.2s;
     }
-    .team-avatar {
-      width: 65px;
-      height: 65px;
+    .team-card:hover {
+      transform: translateY(-4px);
+      border-color: rgba(0, 210, 255, 0.4);
+    }
+    .team-img {
+      width: 110px;
+      height: 110px;
       border-radius: 50%;
-      background: #1e293b;
-      margin: 0 auto 12px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 1.5rem;
+      object-fit: cover;
+      margin: 0 auto 16px;
+      border: 3px solid var(--accent);
+      box-shadow: 0 0 15px var(--accent-glow);
+      display: block;
     }
     .team-card h4 {
-      margin-bottom: 4px;
-    }
-    .team-card span {
-      color: var(--accent);
-      font-size: 0.85rem;
+      font-size: 1.15rem;
+      color: #ffffff;
+      font-weight: 600;
     }
 
-    /* Contact Box */
+    /* Contact / References */
     .contact-container {
       max-width: 850px;
       margin: 0 auto;
@@ -251,8 +225,6 @@
       gap: 24px;
       text-align: center;
     }
-
-    /* References Box */
     .ref-box {
       max-width: 850px;
       margin: 30px auto 0;
@@ -286,6 +258,11 @@
       text-decoration: none;
       margin: 0 8px;
     }
+
+    @media (max-width: 768px) {
+      .hero h1 { font-size: 2.2rem; }
+      .nav-links { display: none; }
+    }
   </style>
 </head>
 <body>
@@ -299,13 +276,12 @@
     <div class="nav-links">
       <a href="#about">About</a>
       <a href="#services">Services</a>
-      <a href="#media">Showcase</a>
       <a href="#team">Team</a>
       <a href="#contact">Contact</a>
     </div>
   </nav>
 
-  <!-- Step 4: Home (Intro) -->
+  <!-- Home (Intro) -->
   <section class="hero">
     <div class="badge">Next-Generation IT & Software Engineering</div>
     <h1>Driving Digital Growth Through Smart Technology</h1>
@@ -313,20 +289,20 @@
     <a href="#contact" class="btn-primary">Connect With Us</a>
   </section>
 
-  <!-- Step 4: About (Background) -->
+  <!-- About (Background & Mission) -->
   <section id="about" class="section">
     <div class="section-title">
       <h2>About Clyvex Tech</h2>
       <p>Pioneering technological agility and digital transformation</p>
     </div>
-    <div class="card" style="max-width: 850px; margin: 0 auto;">
+    <div class="about-card">
       <p style="margin-bottom: 12px;"><strong>Clyvex Tech</strong> is an agile technology and software solutions consultancy committed to accelerating business growth. We combine modern architectural frameworks with user-first design to deliver resilient, scalable, and high-performance digital products.</p>
       <p><strong>Mission:</strong> To empower modern businesses through robust software engineering and smart digital integration.<br>
       <strong>Vision:</strong> To become a leading regional tech catalyst recognized for clean code, reliability, and impactful innovation.</p>
     </div>
   </section>
 
-  <!-- Step 4: Content (Services Details) -->
+  <!-- Content (Services Details) -->
   <section id="services" class="section">
     <div class="section-title">
       <h2>Products & Services</h2>
@@ -352,60 +328,33 @@
     </div>
   </section>
 
-  <!-- Step 5-6: Interactive Elements (Showcase & Video) -->
-  <section id="media" class="section">
-    <div class="section-title">
-      <h2>Interactive Product Showcase</h2>
-      <p>Watch our tech stack workflow and explore quick FAQs</p>
-    </div>
-    <div class="video-container">
-      <iframe src="https://www.youtube-nocookie.com/embed/dQw4w9WgXcQ" title="Tech Overview Video" allowfullscreen></iframe>
-    </div>
-
-    <!-- Interactive Dropdowns -->
-    <div style="margin-top: 30px;">
-      <details>
-        <summary>What technology stack does Clyvex Tech use?</summary>
-        <p>We primarily build on React, Next.js, Node.js, Python, and cloud infrastructure including Vercel and AWS.</p>
-      </details>
-      <details>
-        <summary>How long does a standard web project take?</summary>
-        <p>Depending on complexity, standard corporate web solutions take 2 to 4 weeks from design to deployment.</p>
-      </details>
-    </div>
-  </section>
-
-  <!-- Step 4: Team Members -->
+  <!-- Team Members (Photos & Names Only) -->
   <section id="team" class="section">
     <div class="section-title">
-      <h2>Our Core Team</h2>
-      <p>The minds behind Clyvex Tech</p>
+      <h2>Our Team Members</h2>
+      <p>The core group members behind Clyvex Tech</p>
     </div>
     <div class="team-grid">
       <div class="team-card">
-        <div class="team-avatar">👨‍💻</div>
-        <h4>Team Lead</h4>
-        <span>Project Director</span>
+        <img class="team-img" src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=300&auto=format&fit=crop&q=80" alt="Member 1" />
+        <h4>Member 1 Name</h4>
       </div>
       <div class="team-card">
-        <div class="team-avatar">🎨</div>
-        <h4>UI/UX Lead</h4>
-        <span>Design & Branding</span>
+        <img class="team-img" src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=300&auto=format&fit=crop&q=80" alt="Member 2" />
+        <h4>Member 2 Name</h4>
       </div>
       <div class="team-card">
-        <div class="team-avatar">⚙️</div>
-        <h4>Tech Lead</h4>
-        <span>Full-Stack Engineer</span>
+        <img class="team-img" src="https://images.unsplash.com/photo-1517841905240-472988babdf9?w=300&auto=format&fit=crop&q=80" alt="Member 3" />
+        <h4>Member 3 Name</h4>
       </div>
       <div class="team-card">
-        <div class="team-avatar">📊</div>
-        <h4>Marketing Lead</h4>
-        <span>Social Media Strategist</span>
+        <img class="team-img" src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=300&auto=format&fit=crop&q=80" alt="Member 4" />
+        <h4>Member 4 Name</h4>
       </div>
     </div>
   </section>
 
-  <!-- Step 4: Contact & References -->
+  <!-- Contact & References -->
   <section id="contact" class="section">
     <div class="section-title">
       <h2>Contact Information</h2>
@@ -429,13 +378,12 @@
       </div>
     </div>
 
-    <!-- References Section -->
+    <!-- References -->
     <div class="ref-box">
       <strong>Academic & Project References:</strong>
       <ul>
-        <li>Vercel Platform Documentation: <a href="https://vercel.com/docs" target="_blank">vercel.com/docs</a></li>
-        <li>MDN Web Docs (HTML5 & Semantic Structure): <a href="https://developer.mozilla.org" target="_blank">developer.mozilla.org</a></li>
-        <li>Modern Web Design Guidelines (2026 Standards)</li>
+        <li>Vercel Platform Deployment Documentation: <a href="https://vercel.com/docs" target="_blank">vercel.com/docs</a></li>
+        <li>MDN Web Docs (Semantic HTML5 & Modern CSS): <a href="https://developer.mozilla.org" target="_blank">developer.mozilla.org</a></li>
       </ul>
     </div>
   </section>
