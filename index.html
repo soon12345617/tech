@@ -27,7 +27,7 @@
       overflow-x: hidden;
     }
 
-    /* 1. Header & Navigation */
+    /* 1. Navbar & Logo */
     nav {
       display: flex;
       justify-content: space-between;
@@ -78,7 +78,7 @@
       color: var(--accent);
     }
 
-    /* Section Styling */
+    /* Section Global */
     .section {
       padding: 60px 8%;
     }
@@ -148,7 +148,7 @@
       margin: 0 auto;
     }
 
-    /* Content: Services Details */
+    /* Content: Services */
     .grid {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
@@ -176,12 +176,12 @@
       font-size: 0.95rem;
     }
 
-    /* Team: Members (Photo & Name) */
+    /* Team Grid - 6 Members */
     .team-grid {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
       gap: 24px;
-      max-width: 900px;
+      max-width: 1000px;
       margin: 0 auto;
     }
     .team-card {
@@ -207,9 +207,18 @@
       display: block;
     }
     .team-card h4 {
-      font-size: 1.15rem;
+      font-size: 1.05rem;
       color: #ffffff;
       font-weight: 600;
+    }
+    .team-card .tag {
+      display: inline-block;
+      margin-top: 6px;
+      font-size: 0.75rem;
+      color: var(--accent);
+      background: rgba(0, 210, 255, 0.1);
+      padding: 2px 8px;
+      border-radius: 4px;
     }
 
     /* Contact Section */
@@ -244,6 +253,7 @@
     @media (max-width: 768px) {
       .hero h1 { font-size: 2.2rem; }
       .nav-links { display: none; }
+      .team-grid { grid-template-columns: repeat(2, 1fr); }
     }
   </style>
 </head>
@@ -263,7 +273,7 @@
     </div>
   </nav>
 
-  <!-- Step 4: Home (Intro) -->
+  <!-- Home (Intro) -->
   <section class="hero">
     <div class="badge">Next-Generation IT & Software Engineering</div>
     <h1>Driving Digital Growth Through Smart Technology</h1>
@@ -271,7 +281,7 @@
     <a href="#contact" class="btn-primary">Connect With Us</a>
   </section>
 
-  <!-- Step 4: About (Background & Mission) -->
+  <!-- About (Background & Mission) -->
   <section id="about" class="section">
     <div class="section-title">
       <h2>About Clyvex Tech</h2>
@@ -284,7 +294,7 @@
     </div>
   </section>
 
-  <!-- Step 4: Content (Services Details) -->
+  <!-- Content (Services Details) -->
   <section id="services" class="section">
     <div class="section-title">
       <h2>Products & Services</h2>
@@ -310,33 +320,53 @@
     </div>
   </section>
 
-  <!-- Step 4: Team Members (Photos & Names Only) -->
+  <!-- Team Members (6 Members) -->
   <section id="team" class="section">
     <div class="section-title">
       <h2>Our Team Members</h2>
       <p>The core group members behind Clyvex Tech</p>
     </div>
     <div class="team-grid">
+      <!-- Member 1: Yong Jun Jie (Leader) -->
       <div class="team-card">
-        <img class="team-img" src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=300&auto=format&fit=crop&q=80" alt="Member 1" />
-        <h4>Member 1 Name</h4>
+        <img class="team-img" src="./a0f9079e-7eb1-4b5b-bd3a-7ab0858b345b.jpg" alt="Yong Jun Jie" />
+        <h4>Yong Jun Jie</h4>
+        <span class="tag">Leader</span>
       </div>
+
+      <!-- Member 2: Hu Guan Jing -->
       <div class="team-card">
-        <img class="team-img" src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=300&auto=format&fit=crop&q=80" alt="Member 2" />
-        <h4>Member 2 Name</h4>
+        <img class="team-img" src="./b5f00694-85af-4587-8e67-4cb172bbd698.jpeg" alt="Hu Guan Jing" />
+        <h4>Hu Guan Jing</h4>
       </div>
+
+      <!-- Member 3: Chee Wei Keong -->
       <div class="team-card">
-        <img class="team-img" src="https://images.unsplash.com/photo-1517841905240-472988babdf9?w=300&auto=format&fit=crop&q=80" alt="Member 3" />
-        <h4>Member 3 Name</h4>
+        <img class="team-img" src="./eb0393ee-db48-4f14-8f4a-76bf583de048.jpeg" alt="Chee Wei Keong" />
+        <h4>Chee Wei Keong</h4>
       </div>
+
+      <!-- Member 4: Loh Yee Siang -->
       <div class="team-card">
-        <img class="team-img" src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=300&auto=format&fit=crop&q=80" alt="Member 4" />
-        <h4>Member 4 Name</h4>
+        <img class="team-img" src="./9a43f4f2-3418-44e0-b2c1-db66ae6edbac.jpeg" alt="Loh Yee Siang" />
+        <h4>Loh Yee Siang</h4>
+      </div>
+
+      <!-- Member 5: Lee Soon Foong -->
+      <div class="team-card">
+        <img class="team-img" src="./5701b1f8-270d-4e70-9b37-b43fd1add402.jpeg" alt="Lee Soon Foong" />
+        <h4>Lee Soon Foong</h4>
+      </div>
+
+      <!-- Member 6: Ethan Kiau Keng Hin -->
+      <div class="team-card">
+        <img class="team-img" src="./33b0855f-dff6-4557-a013-6eb42752857a.jpeg" alt="Ethan Kiau Keng Hin" />
+        <h4>Ethan Kiau Keng Hin</h4>
       </div>
     </div>
   </section>
 
-  <!-- Step 4: Contact Information -->
+  <!-- Contact Information -->
   <section id="contact" class="section">
     <div class="section-title">
       <h2>Contact Information</h2>
