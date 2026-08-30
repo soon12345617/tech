@@ -17,7 +17,7 @@
     }
     * {
       box-sizing: border-box;
-      margin: 0;
+ h b     margin: 0;
       padding: 0;
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
     }
@@ -28,7 +28,7 @@
       overflow-x: hidden;
     }
 
-    /* 1. Header & Navigation */
+    /* 1. Navbar & Logo */
     nav {
       display: flex;
       justify-content: space-between;
@@ -96,7 +96,7 @@
       font-size: 0.95rem;
     }
 
-    /* Hero / Home intro */
+    /* Hero */
     .hero {
       text-align: center;
       padding: 90px 20px 60px;
@@ -145,7 +145,7 @@
       transform: translateY(-2px);
     }
 
-    /* Split 2-Column Section (Reference Style) */
+    /* Split 2-Column Section (Exact Reference Style) */
     .split-layout {
       display: grid;
       grid-template-columns: 1fr 1fr;
@@ -212,7 +212,7 @@
       box-shadow: 0 10px 30px rgba(0, 210, 255, 0.1);
     }
 
-    /* Why Choose List */
+    /* Why Choose List (Exact Reference Style) */
     .why-list {
       list-style: none;
       display: flex;
@@ -230,43 +230,6 @@
       color: var(--accent);
       font-size: 1.1rem;
       line-height: 1.4;
-    }
-
-    /* IT Methodology Flow Steps */
-    .method-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-      gap: 20px;
-      max-width: 1150px;
-      margin: 0 auto;
-    }
-    .method-card {
-      background: var(--card-bg);
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: 24px;
-      position: relative;
-      transition: transform 0.2s, border-color 0.2s;
-    }
-    .method-card:hover {
-      transform: translateY(-4px);
-      border-color: rgba(0, 210, 255, 0.4);
-    }
-    .method-step {
-      font-size: 1.8rem;
-      font-weight: 800;
-      color: rgba(0, 210, 255, 0.3);
-      margin-bottom: 12px;
-      font-family: monospace;
-    }
-    .method-card h3 {
-      font-size: 1.15rem;
-      color: #fff;
-      margin-bottom: 8px;
-    }
-    .method-card p {
-      color: var(--text-muted);
-      font-size: 0.9rem;
     }
 
     /* Services Grid */
@@ -298,7 +261,7 @@
       font-size: 0.95rem;
     }
 
-    /* Team Section: Exact 3 UP 3 DOWN Layout */
+    /* Team Section: Exact 3 UP 3 DOWN */
     .team-grid-3x2 {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
@@ -397,7 +360,7 @@
     </a>
     <div class="nav-links">
       <a href="#about">About</a>
-      <a href="#methodology">Methodology</a>
+      <a href="#expertise">Why Choose Us</a>
       <a href="#services">Services</a>
       <a href="#team">Team</a>
       <a href="#contact">Contact</a>
@@ -412,82 +375,53 @@
     <a href="#contact" class="btn-pill">Connect With Us</a>
   </section>
 
-  <!-- Section 1: About Clyvex Tech (Reference Style) -->
+  <!-- Block 1: EXACT Reference Style - ABOUT CLYVEX TECH -->
   <section id="about" class="section" style="background: rgba(15, 23, 42, 0.4);">
     <div class="split-layout">
+      <!-- Left Content -->
       <div class="split-content">
         <span class="sub-tag">ABOUT CLYVEX TECH</span>
         <h2>Creative ideas,<br>considerate solutions</h2>
         <p class="main-desc">
-          Formed by passionate developers and tech innovators, Clyvex Tech has teamed up with diverse talents to design and develop cutting-edge online solutions. We bring the best digital experience to your business through engineering discipline and outstanding delivery.
+          Formed by a dedicated team of passionate developers and tech innovators, Clyvex Tech has teamed up with diverse talents to design and develop cutting-edge online solutions for growing businesses. We aim to bring the best digital experience through engineering discipline, hard work, and outstanding results.
         </p>
         
         <div class="feature-duo">
           <div class="feature-item">
             <div class="feature-icon">💡</div>
             <div>
-              <h4>Intellectual solutions</h4>
-              <p>We analyze your business workflow to create custom software tailored precisely for you.</p>
+              <h4>Intellectual solutions for your business</h4>
+              <p>We spend time understanding your ideas and requirements to engineer what is best for you.</p>
             </div>
           </div>
           <div class="feature-item">
             <div class="feature-icon">🤝</div>
             <div>
-              <h4>A wise tech partner</h4>
-              <p>We contribute our extensive engineering knowledge to take your digital products to the next level.</p>
+              <h4>A wise tech partner to grow your business</h4>
+              <p>We contribute our extensive engineering knowledge to take your business to the next level.</p>
             </div>
           </div>
         </div>
 
-        <a href="#methodology" class="btn-pill">Our IT Methods</a>
+        <a href="#expertise" class="btn-pill">About Clyvex</a>
       </div>
 
+      <!-- Right Visual Graphic -->
       <div class="split-visual">
         <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800&auto=format&fit=crop&q=80" alt="Tech Architecture & Dashboard Showcase" />
       </div>
     </div>
   </section>
 
-  <!-- Section 2: IT Methodology & Workflow (NEW) -->
-  <section id="methodology" class="section">
-    <div class="section-title">
-      <h2>Our IT Methodology</h2>
-      <p>A rigorous, agile-driven Software Development Life Cycle (SDLC)</p>
-    </div>
-    <div class="method-grid">
-      <div class="method-card">
-        <div class="method-step">01</div>
-        <h3>Discovery & Architecture</h3>
-        <p>Comprehensive system requirement gathering, database schema modeling, and modular architecture planning.</p>
-      </div>
-
-      <div class="method-card">
-        <div class="method-step">02</div>
-        <h3>UI/UX Prototyping</h3>
-        <p>Interactive wireframing and user journey design to ensure intuitive navigation and modern visual appeal.</p>
-      </div>
-
-      <div class="method-card">
-        <div class="method-step">03</div>
-        <h3>Agile Sprint Dev</h3>
-        <p>Iterative code sprints following clean architecture patterns with component reusability and scalability.</p>
-      </div>
-
-      <div class="method-card">
-        <div class="method-step">04</div>
-        <h3>CI/CD & Cloud Launch</h3>
-        <p>Automated regression testing, Vercel/AWS cloud deployment, and 24/7 serverless performance monitoring.</p>
-      </div>
-    </div>
-  </section>
-
-  <!-- Section 3: Why Choose Us (Reference Style with Starred Bullets) -->
-  <section id="expertise" class="section" style="background: rgba(15, 23, 42, 0.4);">
+  <!-- Block 2: EXACT Reference Style - OUR EXPERTISE / WHY CHOOSE CLYVEX? -->
+  <section id="expertise" class="section">
     <div class="split-layout">
+      <!-- Left Visual Graphic -->
       <div class="split-visual">
         <img src="https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?w=800&auto=format&fit=crop&q=80" alt="Why Choose Clyvex Tech" />
       </div>
 
+      <!-- Right Content -->
       <div class="split-content">
         <span class="sub-tag">OUR EXPERTISE</span>
         <h2>Why Choose Clyvex?</h2>
@@ -495,31 +429,31 @@
         <ul class="why-list" style="margin-top: 20px;">
           <li>
             <span class="spark">✱</span>
-            <span>We offer fully personalized, cost-efficient development processes that fit your project scope and budget.</span>
+            <span>We've streamlined our cooperation models to offer fully personalized, cost-efficient processes that fit your budget and needs.</span>
           </li>
           <li>
             <span class="spark">✱</span>
-            <span>High-quality technical consulting during all stages of your software and web engineering project.</span>
+            <span>You can also take advantage of our high-quality technical and business consulting during all stages of your engineering project.</span>
           </li>
           <li>
             <span class="spark">✱</span>
-            <span>Dedicated agile teams focused entirely on your specific business growth milestones.</span>
+            <span>Our strength in providing dedicated development teams lies in our focus on your specific business goals and project scope.</span>
           </li>
           <li>
             <span class="spark">✱</span>
-            <span>We prioritize sustainable, long-term partnerships—ensuring high reliability and client satisfaction.</span>
+            <span>We rely on building long-term business relationships—that's why we have a high client satisfaction and retention rate.</span>
           </li>
           <li>
             <span class="spark">✱</span>
-            <span>Engineered on modern cloud infrastructures with robust security and automated CI/CD deployment.</span>
+            <span>Each of our dedicated development teams focuses on providing business-changing solutions built on industry-leading design thinking expertise.</span>
           </li>
         </ul>
       </div>
     </div>
   </section>
 
-  <!-- Section 4: Products & Services Details -->
-  <section id="services" class="section">
+  <!-- Section 3: Products & Services Details -->
+  <section id="services" class="section" style="background: rgba(15, 23, 42, 0.4);">
     <div class="section-title">
       <h2>Products & Services</h2>
       <p>Tailored technology capabilities to solve real-world business challenges</p>
@@ -544,8 +478,8 @@
     </div>
   </section>
 
-  <!-- Section 5: Team Members (Fixed 3 UP 3 DOWN) -->
-  <section id="team" class="section" style="background: rgba(15, 23, 42, 0.4);">
+  <!-- Section 4: Team Members (Fixed 3 UP 3 DOWN) -->
+  <section id="team" class="section">
     <div class="section-title">
       <h2>Our Team Members</h2>
       <p>The core group members behind Clyvex Tech</p>
@@ -590,8 +524,8 @@
     </div>
   </section>
 
-  <!-- Section 6: Contact Information -->
-  <section id="contact" class="section">
+  <!-- Section 5: Contact Information -->
+  <section id="contact" class="section" style="background: rgba(15, 23, 42, 0.4);">
     <div class="section-title">
       <h2>Contact Information</h2>
       <p>Reach out to our engineering team</p>
@@ -621,7 +555,7 @@
     <div>
       <a href="https://instagram.com" target="_blank">Instagram (@clyvex tech)</a> •
       <a href="#about">About</a> •
-      <a href="#methodology">Methodology</a> •
+      <a href="#expertise">Why Choose Us</a> •
       <a href="#services">Services</a> •
       <a href="#contact">Contact</a>
     </div>
