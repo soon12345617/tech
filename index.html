@@ -17,7 +17,7 @@
     }
     * {
       box-sizing: border-box;
- h b     margin: 0;
+      margin: 0;
       padding: 0;
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
     }
@@ -145,7 +145,7 @@
       transform: translateY(-2px);
     }
 
-    /* Split 2-Column Section (Exact Reference Style) */
+    /* Split 2-Column Section (Reference Style) */
     .split-layout {
       display: grid;
       grid-template-columns: 1fr 1fr;
@@ -212,7 +212,7 @@
       box-shadow: 0 10px 30px rgba(0, 210, 255, 0.1);
     }
 
-    /* Why Choose List (Exact Reference Style) */
+    /* Why Choose List (Reference Style) */
     .why-list {
       list-style: none;
       display: flex;
@@ -261,11 +261,11 @@
       font-size: 0.95rem;
     }
 
-    /* Team Section: Exact 3 UP 3 DOWN */
+    /* Team Section: STRICT 3 IN A ROW (3 Up 3 Down) */
     .team-grid-3x2 {
       display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 26px;
+      grid-template-columns: repeat(3, 1fr) !important;
+      gap: 20px;
       max-width: 960px;
       margin: 0 auto;
     }
@@ -273,7 +273,7 @@
       background: var(--card-bg);
       border: 1px solid var(--border);
       border-radius: 16px;
-      padding: 26px 16px;
+      padding: 22px 12px;
       text-align: center;
       transition: transform 0.2s, border-color 0.2s;
     }
@@ -282,27 +282,28 @@
       border-color: rgba(0, 210, 255, 0.4);
     }
     .team-img {
-      width: 110px;
-      height: 110px;
+      width: 95px;
+      height: 95px;
       border-radius: 50%;
       object-fit: cover;
-      margin: 0 auto 16px;
+      margin: 0 auto 12px;
       border: 3px solid var(--accent);
-      box-shadow: 0 0 15px var(--accent-glow);
+      box-shadow: 0 0 12px var(--accent-glow);
       display: block;
     }
     .team-card h4 {
-      font-size: 1.1rem;
+      font-size: 1rem;
       color: #ffffff;
       font-weight: 600;
+      word-break: break-word;
     }
     .team-card .tag {
       display: inline-block;
       margin-top: 6px;
-      font-size: 0.75rem;
+      font-size: 0.72rem;
       color: var(--accent);
       background: rgba(0, 210, 255, 0.1);
-      padding: 2px 10px;
+      padding: 2px 8px;
       border-radius: 20px;
       border: 1px solid rgba(0, 210, 255, 0.25);
     }
@@ -340,19 +341,21 @@
     @media (max-width: 900px) {
       .split-layout { grid-template-columns: 1fr; gap: 35px; }
       .feature-duo { grid-template-columns: 1fr; }
-      .team-grid-3x2 { grid-template-columns: repeat(2, 1fr); }
     }
     @media (max-width: 600px) {
       .hero h1 { font-size: 2.2rem; }
       .split-content h2 { font-size: 1.8rem; }
       .nav-links { display: none; }
-      .team-grid-3x2 { grid-template-columns: 1fr; max-width: 280px; }
+      .team-grid-3x2 { gap: 10px; }
+      .team-card { padding: 14px 6px; }
+      .team-img { width: 68px; height: 68px; margin-bottom: 8px; }
+      .team-card h4 { font-size: 0.78rem; }
+      .team-card .tag { font-size: 0.65rem; padding: 1px 6px; }
     }
   </style>
 </head>
 <body>
 
-  <!-- Navigation -->
   <nav>
     <a href="#" class="logo-container">
       <div class="logo-icon">C</div>
@@ -367,7 +370,6 @@
     </div>
   </nav>
 
-  <!-- Hero / Home Intro -->
   <section class="hero">
     <div class="badge">Next-Generation IT & Software Engineering</div>
     <h1>Driving Digital Growth Through Smart Technology</h1>
@@ -375,10 +377,8 @@
     <a href="#contact" class="btn-pill">Connect With Us</a>
   </section>
 
-  <!-- Block 1: EXACT Reference Style - ABOUT CLYVEX TECH -->
   <section id="about" class="section" style="background: rgba(15, 23, 42, 0.4);">
     <div class="split-layout">
-      <!-- Left Content -->
       <div class="split-content">
         <span class="sub-tag">ABOUT CLYVEX TECH</span>
         <h2>Creative ideas,<br>considerate solutions</h2>
@@ -406,22 +406,18 @@
         <a href="#expertise" class="btn-pill">About Clyvex</a>
       </div>
 
-      <!-- Right Visual Graphic -->
       <div class="split-visual">
         <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800&auto=format&fit=crop&q=80" alt="Tech Architecture & Dashboard Showcase" />
       </div>
     </div>
   </section>
 
-  <!-- Block 2: EXACT Reference Style - OUR EXPERTISE / WHY CHOOSE CLYVEX? -->
   <section id="expertise" class="section">
     <div class="split-layout">
-      <!-- Left Visual Graphic -->
       <div class="split-visual">
         <img src="https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?w=800&auto=format&fit=crop&q=80" alt="Why Choose Clyvex Tech" />
       </div>
 
-      <!-- Right Content -->
       <div class="split-content">
         <span class="sub-tag">OUR EXPERTISE</span>
         <h2>Why Choose Clyvex?</h2>
@@ -452,7 +448,6 @@
     </div>
   </section>
 
-  <!-- Section 3: Products & Services Details -->
   <section id="services" class="section" style="background: rgba(15, 23, 42, 0.4);">
     <div class="section-title">
       <h2>Products & Services</h2>
@@ -478,45 +473,38 @@
     </div>
   </section>
 
-  <!-- Section 4: Team Members (Fixed 3 UP 3 DOWN) -->
   <section id="team" class="section">
     <div class="section-title">
       <h2>Our Team Members</h2>
       <p>The core group members behind Clyvex Tech</p>
     </div>
     <div class="team-grid-3x2">
-      <!-- Row 1: Member 1 (Leader) -->
       <div class="team-card">
         <img class="team-img" src="./a0f9079e-7eb1-4b5b-bd3a-7ab0858b345b.jpeg" alt="Yong Jun Jie" />
         <h4>Yong Jun Jie</h4>
         <span class="tag">Leader</span>
       </div>
 
-      <!-- Row 1: Member 2 -->
       <div class="team-card">
         <img class="team-img" src="./b5f00694-85af-4587-8e67-4cb172bbd698.jpeg" alt="Hu Guan Jing" />
         <h4>Hu Guan Jing</h4>
       </div>
 
-      <!-- Row 1: Member 3 -->
       <div class="team-card">
         <img class="team-img" src="./eb0393ee-db48-4f14-8f4a-76bf583de048.jpeg" alt="Chee Wei Keong" />
         <h4>Chee Wei Keong</h4>
       </div>
 
-      <!-- Row 2: Member 4 -->
       <div class="team-card">
         <img class="team-img" src="./9a43f4f2-3418-44e0-b2c1-db66ae6edbac.jpeg" alt="Loh Yee Siang" />
         <h4>Loh Yee Siang</h4>
       </div>
 
-      <!-- Row 2: Member 5 -->
       <div class="team-card">
         <img class="team-img" src="./5701b1f8-270d-4e70-9b37-b43fd1add402.jpeg" alt="Lee Soon Foong" />
         <h4>Lee Soon Foong</h4>
       </div>
 
-      <!-- Row 2: Member 6 -->
       <div class="team-card">
         <img class="team-img" src="./33b0855f-dff6-4557-a013-6eb42752857a.jpeg" alt="Ethan Kiau Keng Hin" />
         <h4>Ethan Kiau Keng Hin</h4>
@@ -524,7 +512,6 @@
     </div>
   </section>
 
-  <!-- Section 5: Contact Information -->
   <section id="contact" class="section" style="background: rgba(15, 23, 42, 0.4);">
     <div class="section-title">
       <h2>Contact Information</h2>
@@ -547,19 +534,4 @@
         <p><a href="https://instagram.com" target="_blank" style="color: var(--accent); text-decoration: none;">@clyvex tech</a></p>
       </div>
     </div>
-  </section>
-
-  <!-- Footer -->
-  <footer>
-    <p>© 2026 Clyvex Tech. All rights reserved.</p>
-    <div>
-      <a href="https://instagram.com" target="_blank">Instagram (@clyvex tech)</a> •
-      <a href="#about">About</a> •
-      <a href="#expertise">Why Choose Us</a> •
-      <a href="#services">Services</a> •
-      <a href="#contact">Contact</a>
-    </div>
-  </footer>
-
-</body>
-</html>
+  </
